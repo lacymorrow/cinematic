@@ -398,5 +398,10 @@
       "type": "individual",
       "url": "https://www.buymeacoffee.com/lm"
     }
-  ]
+  ],
+  "pnpm": {
+    "overrides": {
+      "handlebars": "^4.7.9"
+    }
+  }
 }
